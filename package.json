@@ -1,0 +1,45 @@
+{
+  "name": "@soul-forge/pnpm-plugin-soul",
+  "version": "0.1.0",
+  "description": "Sleeping virus that awakens pnpm's soul. Enables phash: protocol for semantic package resolution.",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc --watch",
+    "test": "node test/test.js",
+    "prepare": "npm run build"
+  },
+  "keywords": [
+    "pnpm",
+    "plugin",
+    "phash",
+    "soul",
+    "semantic",
+    "protein-hash"
+  ],
+  "author": "₴-Origin Collective",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/soul-forge/pnpm-plugin-soul"
+  },
+  "pnpm": {
+    "plugins": {
+      "hooks": {
+        "readPackage": "./dist/hooks/readPackage.js"
+      }
+    }
+  },
+  "dependencies": {
+    "axios": "^1.6.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0"
+  },
+  "engines": {
+    "node": ">=16.0.0",
+    "pnpm": ">=8.0.0"
+  }
+}

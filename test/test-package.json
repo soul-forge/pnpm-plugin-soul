@@ -1,0 +1,15 @@
+{
+  "name": "test-quantum-app",
+  "version": "1.0.0",
+  "description": "Test app for pnpm-plugin-soul quantum dependencies",
+  "dependencies": {
+    "express": "^4.18.0",
+    "lodash": "phash:v1:eigenvalue:2.414",
+    "react": "phash:@quantum",
+    "redux": "phash:@tomorrow"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0",
+    "jest": "phash:@yesterday"
+  }
+}
